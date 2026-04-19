@@ -1,8 +1,11 @@
 import { Router } from "express";
-import upload from "../Controller/controller.contact.js";
+import { uploadcontact, getcontacts, updatecontact, deletecontact} from "../Controller/controller.contact.js";
 
 const router = Router();
 
-router.get('/upload', upload);
+router.post('/upload', uploadcontact);
+router.get('/contacts', getcontacts);
+router.post('/updatecontact', updatecontact);
+router.post('/deletecontact', deletecontact);
 
 export default router;
